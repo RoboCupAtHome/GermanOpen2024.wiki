@@ -1,14 +1,19 @@
-Team Leader Meeting 17.04. Decisions:
+### Team Leader Meeting 17.04. 
+
+Decisions:
+
 Storing Groceries:
 - Recognition of Objects needs to be shown clearly (Pointing at object/Attempting a grasp)
+
 Receptionist:
 - There can be additional chairs in the party area
 - The guest will not get lost while guiding to the party area
+
 Carry my Luggage:
 - Obstacles can be placed on the way to the car AND on the way back to the arena
 - there is no score penalty for just asking the person to wait in place
 
 
-Issues:
-- Partial points for only picking tiny/heavy
+### Rulebook/Scoring Issues:
+- Partial points for only picking tiny/heavy?
 - Visualize objects in storing groceries?
