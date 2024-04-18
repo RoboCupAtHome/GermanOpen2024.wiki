@@ -17,3 +17,4 @@ Carry my Luggage:
 ### Rulebook/Scoring Issues:
 - Partial points for only picking tiny/heavy?
 - Visualize objects in storing groceries?
+- Wording in Receptionist. Host is also a Party Guest
