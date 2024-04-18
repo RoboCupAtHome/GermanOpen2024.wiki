@@ -20,3 +20,4 @@ Carry my Luggage:
 - Wording in Receptionist (Introducing a guest to each other guest). Host is also a Party Guest!
 - Survey for Receptionist: Questions are mixed between positive and negative (The robot is polite/The robot tries to hurt people). But the scale is always Disagree --- Agree (1-5). Some people seem to confuse this with 1 is always a bad grade and 5 is a good one. 
 - Carry my Luggage: Apply penalty for rediscovering only if robot scores afterwards
+- GPSR: Pause timer in between commands to give time for referees to setup the arena
