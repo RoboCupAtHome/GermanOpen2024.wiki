@@ -46,3 +46,5 @@ Stickler
 - Carry my Luggage: Apply penalty for rediscovering only if robot scores afterwards
 - GPSR: Pause timer in between commands to give time for referees to setup the arena. Specifically: Pause timer when robot returns to inspection point. Resume timer when operator steps in front of the robot again.
 - In Restaurant: Serve an Order needs to give more points than take an order. DEM need to be adjusted.
+- Allowed partial scoring for bonus points in storing groceries: Half points for only picking tiny object
+- Allowed partial points for describing the guest in receptionist: 25% of points per correct descriptor -25% for wrong descriptor
