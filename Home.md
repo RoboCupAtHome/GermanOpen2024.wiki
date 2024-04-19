@@ -50,4 +50,5 @@ Stickler
 - Allowed partial points for describing the guest in receptionist: 25% of points per correct descriptor -25% for wrong descriptor
 - EGPSR: Maybe give points for just finding people wanting assistance same as finding objects. Understanding the command could give partial points for solving. 
 - Maybe more problem setups for EGPSR. More objects, not more people necessarily.
+- Commands by people need to setup on the fly. Slightly problematic for referee, maybe catch with logic in generator but might be difficult and too restricting.
 - (for next year) Maybe do different simpler commands for the robot like just bring me a drink. Maybe complete table setting, Cupboard door is opened but should be closed, Drawer is opened but should be closed. Maybe give less points for completing problems from the same category to encourage diverse set of skills and allow us to just put more problems of the same type to reduce boring search time
