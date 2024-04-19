@@ -48,3 +48,6 @@ Stickler
 - In Restaurant: Serve an Order needs to give more points than take an order. DEM need to be adjusted.
 - Allowed partial scoring for bonus points in storing groceries: Half points for only picking tiny object
 - Allowed partial points for describing the guest in receptionist: 25% of points per correct descriptor -25% for wrong descriptor
+- EGPSR: Maybe give points for just finding people wanting assistance same as finding objects. Understanding the command could give partial points for solving. 
+- Maybe more problem setups for EGPSR. More objects, not more people necessarily.
+- (for next year) Maybe do different simpler commands for the robot like just bring me a drink. Maybe complete table setting, Cupboard door is opened but should be closed, Drawer is opened but should be closed. Maybe give less points for completing problems from the same category to encourage diverse set of skills and allow us to just put more problems of the same type to reduce boring search time
