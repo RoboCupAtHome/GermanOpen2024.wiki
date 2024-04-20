@@ -56,3 +56,4 @@ Stickler
 - Stickler just showing log for identifying rule breakers is not enough
 - Stickler: Bonus reward is mainly for making eye contact.
 - (for next year): Eye contact is not really bonus worthy. Maybe make it a requirement of the main goal (penalty for not making eye contact)
+- Wrt mapping in restaurant. Maybe state the procedure more specific like: When the team is called to place their robot at the start position, the robot is allowed to start recording a map. The robot MUST move in a straight line from the queue to the start.
